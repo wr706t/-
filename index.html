@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>轮回勇者：魔王与系统的终章</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 游戏标题区 -->
+    <div class="title">轮回勇者：魔王与系统的终章</div>
+
+    <!-- 游戏说明区 -->
+    <div class="notice">
+        <h3>游戏说明</h3>
+        <p>1. 扮演无名勇者，踏上打破轮回的冒险之旅，结识伙伴，对抗系统；</p>
+        <p>2. 从剧情中提取<b>单个关键词</b>在搜索框输入，解锁线索、伙伴与考验；</p>
+        <p>3. 最终将面临三重抉择，解锁不同结局，寻找破解轮回的真结局！</p>
+    </div>
+
+    <!-- 剧情展示区（核心邮件/冒险日志风格） -->
+    <div class="story-box" id="storyBox">
+        <div class="email">
+            <p>发件人：村长（边境村）</p>
+            <p>时间：大陆历372年，春</p>
+            <p>主题：勇者，请背负使命前行</p>
+            <p>无名的勇者啊，你是被预言选中的人。我们的村庄世代受魔王侵扰，无数勇者出发，却无一人归来——直到上周，一位幸存的旅人带回消息：杀死魔王的勇者，会成为新的魔王，这是被“系统”操控的轮回诅咒！但旅人留下了一句话：“找到志同道合的伙伴，不按规则行事，才能打破宿命。” 这把生锈的弑魔剑交给你，它能感知系统的力量。现在，出发吧，去迷雾森林寻找第一个线索，记住，不要轻信“规则”！</p>
+        </div>
+    </div>
+
+    <!-- 关键词搜索区 -->
+    <div class="search-box">
+        <input type="text" id="keywordInput" placeholder="请输入单个关键词搜索（如：边境村）">
+        <button onclick="searchKeyword()">探索线索</button>
+        <p id="tipText">提示：从剧情中提取关键词，每次仅能输入一个，解锁伙伴与考验！</p>
+    </div>
+
+    <!-- 背景音乐（可选，冒险氛围BGM） -->
+    <audio autoplay loop volume="0.2">
+        <source src="bgm.mp3" type="audio/mpeg">
+        您的浏览器不支持音频播放
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
